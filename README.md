@@ -1,10 +1,20 @@
-# React + Vite
+# Landing page
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A responsive one-page site made to practise React and Tailwind CSS.
 
-Currently, two official plugins are available:
+**Live:** https://page021.netlify.app
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react/README.md) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+It has hero, about, developer, contact and footer sections. It's a design exercise, so some text is placeholder.
 
-- link => https://page021.netlify.app
+## Built with
+
+React, Vite, Tailwind CSS, React Icons
+
+## Run it
+
+```bash
+npm install
+npm run dev
+```
+
+Then open http://localhost:5173. The sections are in `src/componet`.
